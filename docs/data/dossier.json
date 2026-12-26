@@ -1,0 +1,434 @@
+{
+  "generated_at": "2026-12-26T22:00:00+00:00",
+  "mode": "DEMO_CURATED",
+  "stats": {
+    "total_headlines": 8,
+    "total_sources": 8,
+    "total_cases": 4,
+    "avg_temperature": 73.8
+  },
+  "cases": [
+    {
+      "id": "CASE-001",
+      "topic": "JUROS · INFLAÇÃO · MERCADO",
+      "category": "ECONOMIA",
+      "summary": "O mesmo anúncio de taxa de juros é enquadrado como medida de alívio e estabilidade por uma fonte e como choque de risco sobre o crescimento por outra.",
+      "left": {
+        "source": "Portal A — Economia",
+        "url": "https://exemplo.org/caso-1-a",
+        "title": "Decisão de juros traz alívio e reforça estabilidade contra a inflação",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": 0.333,
+          "temperature": 32,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.333,
+          "triggers": [
+            {
+              "word": "inflação",
+              "type": "negativo"
+            },
+            {
+              "word": "alívio",
+              "type": "positivo"
+            },
+            {
+              "word": "estabilidade",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "alívio",
+            "estabilidade"
+          ],
+          "negative_hits": [
+            "inflação"
+          ]
+        }
+      },
+      "right": {
+        "source": "Portal B — Mercado",
+        "url": "https://exemplo.org/caso-1-b",
+        "title": "Alerta crítico: manutenção de juros pressiona mercado e amplia risco de queda!",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": -1.0,
+          "temperature": 100,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.636,
+          "triggers": [
+            {
+              "word": "alerta",
+              "type": "alarme"
+            },
+            {
+              "word": "crítico",
+              "type": "alarme"
+            },
+            {
+              "word": "pressiona",
+              "type": "negativo"
+            },
+            {
+              "word": "queda",
+              "type": "negativo"
+            },
+            {
+              "word": "risco",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "alerta",
+            "crítico",
+            "pressiona",
+            "queda",
+            "risco"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 13,
+        "divergence": 67,
+        "sentiment_delta": 1.333,
+        "temperature_delta": 68,
+        "shared_terms": [
+          "juros"
+        ],
+        "exclusive_a": [
+          "alívio",
+          "decisão",
+          "estabilidade",
+          "inflação",
+          "reforça",
+          "traz"
+        ],
+        "exclusive_b": [
+          "alerta",
+          "amplia",
+          "crítico",
+          "manutenção",
+          "mercado",
+          "pressiona"
+        ]
+      }
+    },
+    {
+      "id": "CASE-002",
+      "topic": "INTELIGÊNCIA ARTIFICIAL · EMPREGO",
+      "category": "TECNOLOGIA",
+      "summary": "Cobertura sobre adoção de IA em empresas alterna entre narrativa de inovação e produtividade versus alerta de cortes e insegurança trabalhista.",
+      "left": {
+        "source": "Revista Tech",
+        "url": "https://exemplo.org/caso-2-a",
+        "title": "Avanço histórico da IA impulsiona inovação e gera crescimento recorde no setor",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": 1.0,
+          "temperature": 72,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.455,
+          "triggers": [
+            {
+              "word": "avanço",
+              "type": "positivo"
+            },
+            {
+              "word": "crescimento",
+              "type": "positivo"
+            },
+            {
+              "word": "histórico",
+              "type": "positivo"
+            },
+            {
+              "word": "inovação",
+              "type": "positivo"
+            },
+            {
+              "word": "recorde",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "avanço",
+            "crescimento",
+            "histórico",
+            "inovação",
+            "recorde"
+          ],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Jornal Trabalho",
+        "url": "https://exemplo.org/caso-2-b",
+        "title": "Expansão acelerada da IA dispara ameaça de cortes e insegurança sobre empregos",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": -1.0,
+          "temperature": 100,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.545,
+          "triggers": [
+            {
+              "word": "ameaça",
+              "type": "alarme"
+            },
+            {
+              "word": "dispara",
+              "type": "alarme"
+            },
+            {
+              "word": "cortes",
+              "type": "negativo"
+            },
+            {
+              "word": "insegurança",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "ameaça",
+            "cortes",
+            "insegurança"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 0,
+        "divergence": 75,
+        "sentiment_delta": 2.0,
+        "temperature_delta": 28,
+        "shared_terms": [],
+        "exclusive_a": [
+          "avanço",
+          "crescimento",
+          "gera",
+          "histórico",
+          "impulsiona",
+          "inovação"
+        ],
+        "exclusive_b": [
+          "acelerada",
+          "ameaça",
+          "cortes",
+          "dispara",
+          "empregos",
+          "expansão"
+        ]
+      }
+    },
+    {
+      "id": "CASE-003",
+      "topic": "ENERGIA · TRANSIÇÃO · CUSTO",
+      "category": "ENERGIA & CLIMA",
+      "summary": "A nova política energética aparece como liderança sustentável em um veículo e como fonte de polêmica e prejuízo ao consumidor em outro.",
+      "left": {
+        "source": "Diário Verde",
+        "url": "https://exemplo.org/caso-3-a",
+        "title": "Acordo de energia sustentável garante proteção ambiental e liderança em transição",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": 1.0,
+          "temperature": 60,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.3,
+          "triggers": [
+            {
+              "word": "acordo",
+              "type": "positivo"
+            },
+            {
+              "word": "proteção",
+              "type": "positivo"
+            },
+            {
+              "word": "sustentável",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "acordo",
+            "proteção",
+            "sustentável"
+          ],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Gazeta Fiscal",
+        "url": "https://exemplo.org/caso-3-b",
+        "title": "Impasse na energia gera polêmica, atraso severo e alerta de prejuízo ao consumidor",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": -1.0,
+          "temperature": 100,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.583,
+          "triggers": [
+            {
+              "word": "alerta",
+              "type": "alarme"
+            },
+            {
+              "word": "severo",
+              "type": "intensificador"
+            },
+            {
+              "word": "atraso",
+              "type": "negativo"
+            },
+            {
+              "word": "impasse",
+              "type": "negativo"
+            },
+            {
+              "word": "polêmica",
+              "type": "negativo"
+            },
+            {
+              "word": "prejuízo",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "alerta",
+            "atraso",
+            "impasse",
+            "polêmica",
+            "prejuízo"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 12,
+        "divergence": 79,
+        "sentiment_delta": 2.0,
+        "temperature_delta": 40,
+        "shared_terms": [
+          "energia"
+        ],
+        "exclusive_a": [
+          "acordo",
+          "ambiental",
+          "garante",
+          "liderança",
+          "proteção",
+          "sustentável"
+        ],
+        "exclusive_b": [
+          "alerta",
+          "atraso",
+          "consumidor",
+          "gera",
+          "impasse",
+          "polêmica"
+        ]
+      }
+    },
+    {
+      "id": "CASE-004",
+      "topic": "SATÉLITE · DADOS · AGRICULTURA",
+      "category": "CIÊNCIA & ESPAÇO",
+      "summary": "Enquadramento sobre monitoramento orbital: uma fonte foca na precisão e solução para safras, enquanto a outra destaca falhas técnicas e dívida pública.",
+      "left": {
+        "source": "Observatório Ciência",
+        "url": "https://exemplo.org/caso-4-a",
+        "title": "Novo satélite entrega solução eficiente e melhora monitoramento de safras agrícolas",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": 1.0,
+          "temperature": 60,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.3,
+          "triggers": [
+            {
+              "word": "eficiente",
+              "type": "positivo"
+            },
+            {
+              "word": "melhora",
+              "type": "positivo"
+            },
+            {
+              "word": "solução",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "eficiente",
+            "melhora",
+            "solução"
+          ],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Coluna Crítica",
+        "url": "https://exemplo.org/caso-4-b",
+        "title": "Projeto de satélite sofre atraso grave, acumula falha e amplia dívida em pesquisa",
+        "published": "2026-12-26",
+        "analysis": {
+          "sentiment": -1.0,
+          "temperature": 66,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.333,
+          "triggers": [
+            {
+              "word": "atraso",
+              "type": "negativo"
+            },
+            {
+              "word": "dívida",
+              "type": "negativo"
+            },
+            {
+              "word": "falha",
+              "type": "negativo"
+            },
+            {
+              "word": "grave",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "atraso",
+            "dívida",
+            "falha",
+            "grave"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 10,
+        "divergence": 67,
+        "sentiment_delta": 2.0,
+        "temperature_delta": 6,
+        "shared_terms": [
+          "satélite"
+        ],
+        "exclusive_a": [
+          "agrícolas",
+          "eficiente",
+          "entrega",
+          "melhora",
+          "monitoramento",
+          "novo"
+        ],
+        "exclusive_b": [
+          "acumula",
+          "amplia",
+          "atraso",
+          "dívida",
+          "falha",
+          "grave"
+        ]
+      }
+    }
+  ]
+}
