@@ -1,432 +1,311 @@
 {
-  "generated_at": "2026-12-26T22:00:00+00:00",
-  "mode": "DEMO_CURATED",
+  "generated_at": "2026-12-27T15:03:42.951180+00:00",
+  "mode": "LIVE_RSS",
   "stats": {
-    "total_headlines": 8,
-    "total_sources": 8,
-    "total_cases": 4,
-    "avg_temperature": 73.8
+    "total_headlines": 44,
+    "total_sources": 4,
+    "total_cases": 5,
+    "avg_temperature": 9.5
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "JUROS · INFLAÇÃO · MERCADO",
-      "category": "ECONOMIA",
-      "summary": "O mesmo anúncio de taxa de juros é enquadrado como medida de alívio e estabilidade por uma fonte e como choque de risco sobre o crescimento por outra.",
+      "topic": "FAMÍLIA · ARAÇATUBA · MANTÉM",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
       "left": {
-        "source": "Portal A — Economia",
-        "url": "https://exemplo.org/caso-1-a",
-        "title": "Decisão de juros traz alívio e reforça estabilidade contra a inflação",
-        "published": "2026-12-26",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
+        "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
+        "published": "Sun, 27 Dec 2026 10:30:00 -0000",
         "analysis": {
-          "sentiment": 0.333,
-          "temperature": 32,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.333,
-          "triggers": [
-            {
-              "word": "inflação",
-              "type": "negativo"
-            },
-            {
-              "word": "alívio",
-              "type": "positivo"
-            },
-            {
-              "word": "estabilidade",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "alívio",
-            "estabilidade"
-          ],
-          "negative_hits": [
-            "inflação"
-          ]
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
         }
       },
       "right": {
-        "source": "Portal B — Mercado",
-        "url": "https://exemplo.org/caso-1-b",
-        "title": "Alerta crítico: manutenção de juros pressiona mercado e amplia risco de queda!",
-        "published": "2026-12-26",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+        "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+        "published": "Thu, 24 Dec 2026 17:38:00 -0300",
         "analysis": {
-          "sentiment": -1.0,
-          "temperature": 100,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.636,
-          "triggers": [
-            {
-              "word": "alerta",
-              "type": "alarme"
-            },
-            {
-              "word": "crítico",
-              "type": "alarme"
-            },
-            {
-              "word": "pressiona",
-              "type": "negativo"
-            },
-            {
-              "word": "queda",
-              "type": "negativo"
-            },
-            {
-              "word": "risco",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "alerta",
-            "crítico",
-            "pressiona",
-            "queda",
-            "risco"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 13,
-        "divergence": 67,
-        "sentiment_delta": 1.333,
-        "temperature_delta": 68,
+        "convergence": 14,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
         "shared_terms": [
-          "juros"
+          "família"
         ],
         "exclusive_a": [
-          "alívio",
-          "decisão",
-          "estabilidade",
-          "inflação",
-          "reforça",
-          "traz"
+          "araçatuba",
+          "cuco",
+          "cultura",
+          "mantém",
+          "relógios",
+          "viva"
         ],
         "exclusive_b": [
-          "alerta",
-          "amplia",
-          "crítico",
-          "manutenção",
-          "mercado",
-          "pressiona"
+          "bolsa",
+          "confira",
+          "datas",
+          "divulga",
+          "governo",
+          "pagamento"
         ]
       }
     },
     {
       "id": "CASE-002",
-      "topic": "INTELIGÊNCIA ARTIFICIAL · EMPREGO",
-      "category": "TECNOLOGIA",
-      "summary": "Cobertura sobre adoção de IA em empresas alterna entre narrativa de inovação e produtividade versus alerta de cortes e insegurança trabalhista.",
+      "topic": "FACHIN · CASO · MASTER",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 35% com divergência de enquadramento de 2%.",
       "left": {
-        "source": "Revista Tech",
-        "url": "https://exemplo.org/caso-2-a",
-        "title": "Avanço histórico da IA impulsiona inovação e gera crescimento recorde no setor",
-        "published": "2026-12-26",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+        "title": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+        "published": "Sat, 26 Dec 2026 14:06:27 -0000",
         "analysis": {
-          "sentiment": 1.0,
-          "temperature": 72,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.455,
-          "triggers": [
-            {
-              "word": "avanço",
-              "type": "positivo"
-            },
-            {
-              "word": "crescimento",
-              "type": "positivo"
-            },
-            {
-              "word": "histórico",
-              "type": "positivo"
-            },
-            {
-              "word": "inovação",
-              "type": "positivo"
-            },
-            {
-              "word": "recorde",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "avanço",
-            "crescimento",
-            "histórico",
-            "inovação",
-            "recorde"
-          ],
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
       "right": {
-        "source": "Jornal Trabalho",
-        "url": "https://exemplo.org/caso-2-b",
-        "title": "Expansão acelerada da IA dispara ameaça de cortes e insegurança sobre empregos",
-        "published": "2026-12-26",
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais/",
+        "title": "Caso Master: Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais",
+        "published": "Sun, 27 Dec 2026 14:29:22 +0000",
         "analysis": {
-          "sentiment": -1.0,
-          "temperature": 100,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.545,
-          "triggers": [
-            {
-              "word": "ameaça",
-              "type": "alarme"
-            },
-            {
-              "word": "dispara",
-              "type": "alarme"
-            },
-            {
-              "word": "cortes",
-              "type": "negativo"
-            },
-            {
-              "word": "insegurança",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "ameaça",
-            "cortes",
-            "insegurança"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 0,
-        "divergence": 75,
-        "sentiment_delta": 2.0,
-        "temperature_delta": 28,
-        "shared_terms": [],
+        "convergence": 35,
+        "divergence": 2,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 5,
+        "shared_terms": [
+          "caso",
+          "fachin",
+          "master"
+        ],
         "exclusive_a": [
-          "avanço",
-          "crescimento",
-          "gera",
-          "histórico",
-          "impulsiona",
-          "inovação"
+          "manifestar",
+          "mendonça",
+          "pedido",
+          "pgr",
+          "prazo",
+          "tirá"
         ],
         "exclusive_b": [
-          "acelerada",
-          "ameaça",
-          "cortes",
-          "dispara",
-          "empregos",
-          "expansão"
+          "admite",
+          "defender",
+          "ferimentos",
+          "indefensável",
+          "pessoais"
         ]
       }
     },
     {
       "id": "CASE-003",
-      "topic": "ENERGIA · TRANSIÇÃO · CUSTO",
-      "category": "ENERGIA & CLIMA",
-      "summary": "A nova política energética aparece como liderança sustentável em um veículo e como fonte de polêmica e prejuízo ao consumidor em outro.",
+      "topic": "NATAL · TROCAR · GOSTOU",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 25% com divergência de enquadramento de 1%.",
       "left": {
-        "source": "Diário Verde",
-        "url": "https://exemplo.org/caso-3-a",
-        "title": "Acordo de energia sustentável garante proteção ambiental e liderança em transição",
-        "published": "2026-12-26",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+        "title": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+        "published": "Sat, 26 Dec 2026 08:00:00 -0000",
         "analysis": {
-          "sentiment": 1.0,
-          "temperature": 60,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.3,
-          "triggers": [
-            {
-              "word": "acordo",
-              "type": "positivo"
-            },
-            {
-              "word": "proteção",
-              "type": "positivo"
-            },
-            {
-              "word": "sustentável",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "acordo",
-            "proteção",
-            "sustentável"
-          ],
+          "sentiment": 0.0,
+          "temperature": 8,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
       "right": {
-        "source": "Gazeta Fiscal",
-        "url": "https://exemplo.org/caso-3-b",
-        "title": "Impasse na energia gera polêmica, atraso severo e alerta de prejuízo ao consumidor",
-        "published": "2026-12-26",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+        "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+        "published": "Fri, 25 Dec 2026 10:19:00 -0300",
         "analysis": {
-          "sentiment": -1.0,
-          "temperature": 100,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.583,
-          "triggers": [
-            {
-              "word": "alerta",
-              "type": "alarme"
-            },
-            {
-              "word": "severo",
-              "type": "intensificador"
-            },
-            {
-              "word": "atraso",
-              "type": "negativo"
-            },
-            {
-              "word": "impasse",
-              "type": "negativo"
-            },
-            {
-              "word": "polêmica",
-              "type": "negativo"
-            },
-            {
-              "word": "prejuízo",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "alerta",
-            "atraso",
-            "impasse",
-            "polêmica",
-            "prejuízo"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 12,
-        "divergence": 79,
-        "sentiment_delta": 2.0,
-        "temperature_delta": 40,
+        "convergence": 25,
+        "divergence": 1,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 3,
         "shared_terms": [
-          "energia"
+          "natal",
+          "trocar"
         ],
         "exclusive_a": [
-          "acordo",
-          "ambiental",
-          "garante",
-          "liderança",
-          "proteção",
-          "sustentável"
+          "direitos",
+          "gostou",
+          "loja",
+          "obrigada",
+          "presente",
+          "quais"
         ],
         "exclusive_b": [
-          "alerta",
-          "atraso",
-          "consumidor",
-          "gera",
-          "impasse",
-          "polêmica"
+          "compras",
+          "devolver",
+          "lojas",
+          "regras",
+          "saiba"
         ]
       }
     },
     {
       "id": "CASE-004",
-      "topic": "SATÉLITE · DADOS · AGRICULTURA",
-      "category": "CIÊNCIA & ESPAÇO",
-      "summary": "Enquadramento sobre monitoramento orbital: uma fonte foca na precisão e solução para safras, enquanto a outra destaca falhas técnicas e dívida pública.",
+      "topic": "EUA · CHINA · CONSEGUIRÃO",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 18% com divergência de enquadramento de 3%.",
       "left": {
-        "source": "Observatório Ciência",
-        "url": "https://exemplo.org/caso-4-a",
-        "title": "Novo satélite entrega solução eficiente e melhora monitoramento de safras agrícolas",
-        "published": "2026-12-26",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+        "title": "EUA e China conseguirão manter sua frágil trégua em 2027?",
+        "published": "Sat, 26 Dec 2026 05:00:01 -0000",
         "analysis": {
-          "sentiment": 1.0,
-          "temperature": 60,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.3,
-          "triggers": [
-            {
-              "word": "eficiente",
-              "type": "positivo"
-            },
-            {
-              "word": "melhora",
-              "type": "positivo"
-            },
-            {
-              "word": "solução",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "eficiente",
-            "melhora",
-            "solução"
-          ],
+          "sentiment": 0.0,
+          "temperature": 18,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
       "right": {
-        "source": "Coluna Crítica",
-        "url": "https://exemplo.org/caso-4-b",
-        "title": "Projeto de satélite sofre atraso grave, acumula falha e amplia dívida em pesquisa",
-        "published": "2026-12-26",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+        "title": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+        "published": "Sat, 26 Dec 2026 18:04:10 GMT",
         "analysis": {
-          "sentiment": -1.0,
-          "temperature": 66,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.333,
-          "triggers": [
-            {
-              "word": "atraso",
-              "type": "negativo"
-            },
-            {
-              "word": "dívida",
-              "type": "negativo"
-            },
-            {
-              "word": "falha",
-              "type": "negativo"
-            },
-            {
-              "word": "grave",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "atraso",
-            "dívida",
-            "falha",
-            "grave"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 10,
-        "divergence": 67,
-        "sentiment_delta": 2.0,
-        "temperature_delta": 6,
+        "convergence": 18,
+        "divergence": 3,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 8,
         "shared_terms": [
-          "satélite"
+          "eua"
         ],
         "exclusive_a": [
-          "agrícolas",
-          "eficiente",
-          "entrega",
-          "melhora",
-          "monitoramento",
-          "novo"
+          "china",
+          "conseguirão",
+          "frágil",
+          "manter",
+          "trégua"
         ],
         "exclusive_b": [
-          "acumula",
-          "amplia",
-          "atraso",
-          "dívida",
-          "falha",
-          "grave"
+          "cuba",
+          "décadas",
+          "invasão",
+          "preparou"
+        ]
+      }
+    },
+    {
+      "id": "CASE-005",
+      "topic": "MIL · MUTILADOS · DOPADOS",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 0%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
+        "title": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
+        "published": "Fri, 25 Dec 2026 10:35:57 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+        "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+        "published": "Thu, 24 Dec 2026 14:28:00 -0300",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 15,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
+        "shared_terms": [
+          "mil"
+        ],
+        "exclusive_a": [
+          "acontece",
+          "depois",
+          "dopados",
+          "galos",
+          "mutilados",
+          "resgate"
+        ],
+        "exclusive_b": [
+          "atendimentos",
+          "barcos",
+          "fazem",
+          "previdência"
         ]
       }
     }
