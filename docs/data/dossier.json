@@ -1,41 +1,53 @@
 {
-  "generated_at": "2026-12-27T15:03:42.951180+00:00",
+  "generated_at": "2026-12-28T18:33:00.715642+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
-    "total_cases": 5,
-    "avg_temperature": 9.5
+    "total_cases": 4,
+    "avg_temperature": 20.6
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "FAMÍLIA · ARAÇATUBA · MANTÉM",
+      "topic": "CUBA · ATAQUE · EUA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre BBC News Brasil e BBC News Brasil. Convergência lexical de 14% com divergência de enquadramento de 49%.",
       "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-        "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-        "published": "Sun, 27 Dec 2026 10:30:00 -0000",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
+        "title": "Trump ameaça novo ataque a Cuba e diz que 'todas as opções estão na mesa'; acompanhe",
+        "published": "",
         "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
+          "sentiment": -0.883,
+          "temperature": 67,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.214,
+          "triggers": [
+            {
+              "word": "ameaça",
+              "type": "alarme"
+            },
+            {
+              "word": "ataque",
+              "type": "negativo"
+            }
+          ],
           "positive_hits": [],
-          "negative_hits": []
+          "negative_hits": [
+            "ameaça",
+            "ataque"
+          ]
         }
       },
       "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-        "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-        "published": "Thu, 24 Dec 2026 17:38:00 -0300",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
+        "title": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
+        "published": "Mon, 28 Dec 2026 16:56:06 GMT",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -45,105 +57,42 @@
       },
       "metrics": {
         "convergence": 14,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
+        "divergence": 49,
+        "sentiment_delta": 0.883,
+        "temperature_delta": 57,
         "shared_terms": [
-          "família"
+          "cuba"
         ],
         "exclusive_a": [
-          "araçatuba",
-          "cuco",
-          "cultura",
-          "mantém",
-          "relógios",
-          "viva"
+          "acompanhe",
+          "ameaça",
+          "ataque",
+          "mesa",
+          "novo",
+          "opções"
         ],
         "exclusive_b": [
-          "bolsa",
-          "confira",
-          "datas",
-          "divulga",
-          "governo",
-          "pagamento"
+          "agora",
+          "bombardearam",
+          "eua",
+          "objetivos",
+          "sabe"
         ]
       }
     },
     {
       "id": "CASE-002",
-      "topic": "FACHIN · CASO · MASTER",
+      "topic": "VEJA · COMEÇA · QUAIS",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 35% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 24% com divergência de enquadramento de 2%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-        "title": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-        "published": "Sat, 26 Dec 2026 14:06:27 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais/",
-        "title": "Caso Master: Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais",
-        "published": "Sun, 27 Dec 2026 14:29:22 +0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+        "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+        "published": "Mon, 28 Dec 2026 08:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 35,
-        "divergence": 2,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 5,
-        "shared_terms": [
-          "caso",
-          "fachin",
-          "master"
-        ],
-        "exclusive_a": [
-          "manifestar",
-          "mendonça",
-          "pedido",
-          "pgr",
-          "prazo",
-          "tirá"
-        ],
-        "exclusive_b": [
-          "admite",
-          "defender",
-          "ferimentos",
-          "indefensável",
-          "pessoais"
-        ]
-      }
-    },
-    {
-      "id": "CASE-003",
-      "topic": "NATAL · TROCAR · GOSTOU",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 25% com divergência de enquadramento de 1%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-        "title": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
-        "published": "Sat, 26 Dec 2026 08:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 8,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -153,70 +102,9 @@
       },
       "right": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-        "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
-        "published": "Fri, 25 Dec 2026 10:19:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 25,
-        "divergence": 1,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 3,
-        "shared_terms": [
-          "natal",
-          "trocar"
-        ],
-        "exclusive_a": [
-          "direitos",
-          "gostou",
-          "loja",
-          "obrigada",
-          "presente",
-          "quais"
-        ],
-        "exclusive_b": [
-          "compras",
-          "devolver",
-          "lojas",
-          "regras",
-          "saiba"
-        ]
-      }
-    },
-    {
-      "id": "CASE-004",
-      "topic": "EUA · CHINA · CONSEGUIRÃO",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 18% com divergência de enquadramento de 3%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
-        "title": "EUA e China conseguirão manter sua frágil trégua em 2027?",
-        "published": "Sat, 26 Dec 2026 05:00:01 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 18,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
-        "title": "Como Cuba se preparou por décadas para uma invasão dos EUA",
-        "published": "Sat, 26 Dec 2026 18:04:10 GMT",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+        "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+        "published": "Fri, 25 Dec 2026 17:05:00 -0300",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 10,
@@ -228,41 +116,45 @@
         }
       },
       "metrics": {
-        "convergence": 18,
-        "divergence": 3,
+        "convergence": 24,
+        "divergence": 2,
         "sentiment_delta": 0.0,
-        "temperature_delta": 8,
+        "temperature_delta": 5,
         "shared_terms": [
-          "eua"
+          "quais",
+          "serão"
         ],
         "exclusive_a": [
-          "china",
-          "conseguirão",
-          "frágil",
-          "manter",
-          "trégua"
+          "cobrança",
+          "começa",
+          "imposto",
+          "pecado",
+          "produtos",
+          "taxados"
         ],
         "exclusive_b": [
-          "cuba",
-          "décadas",
-          "invasão",
-          "preparou"
+          "débitos",
+          "dívidas",
+          "entenda",
+          "mei",
+          "perdão",
+          "zerados"
         ]
       }
     },
     {
-      "id": "CASE-005",
-      "topic": "MIL · MUTILADOS · DOPADOS",
+      "id": "CASE-003",
+      "topic": "MIL · ANPD · ABRE",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 2%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
-        "title": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-        "published": "Fri, 25 Dec 2026 10:35:57 -0000",
+        "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+        "title": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
+        "published": "Mon, 28 Dec 2026 03:00:01 -0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -286,26 +178,93 @@
         }
       },
       "metrics": {
-        "convergence": 15,
-        "divergence": 0,
+        "convergence": 14,
+        "divergence": 2,
         "sentiment_delta": 0.0,
-        "temperature_delta": 0,
+        "temperature_delta": 5,
         "shared_terms": [
           "mil"
         ],
         "exclusive_a": [
-          "acontece",
-          "depois",
-          "dopados",
-          "galos",
-          "mutilados",
-          "resgate"
+          "abre",
+          "anpd",
+          "concurso",
+          "inscrições",
+          "participar",
+          "primeiro"
         ],
         "exclusive_b": [
           "atendimentos",
           "barcos",
           "fazem",
           "previdência"
+        ]
+      }
+    },
+    {
+      "id": "CASE-004",
+      "topic": "RENDA · AUTÔNOMOS · ALTA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 40%.",
+      "left": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+        "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+        "published": "Sun, 27 Dec 2026 15:24:00 -0300",
+        "analysis": {
+          "sentiment": 0.767,
+          "temperature": 48,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.083,
+          "triggers": [
+            {
+              "word": "alta",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "alta"
+          ],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/binance-2027-renda-fixa-regulacao/",
+        "title": "Regulação e renda fixa: o que a Binance planeja para o Brasil em 2027",
+        "published": "Mon, 28 Dec 2026 18:01:31 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 14,
+        "divergence": 40,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 43,
+        "shared_terms": [
+          "renda"
+        ],
+        "exclusive_a": [
+          "alta",
+          "autônomos",
+          "cnpj",
+          "emitirem",
+          "março",
+          "prazo"
+        ],
+        "exclusive_b": [
+          "binance",
+          "brasil",
+          "fixa",
+          "planeja",
+          "regulação"
         ]
       }
     }
