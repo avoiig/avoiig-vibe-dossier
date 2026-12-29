@@ -1,50 +1,319 @@
 {
-  "generated_at": "2026-12-28T18:33:00.715642+00:00",
+  "generated_at": "2026-12-29T16:13:06.668610+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
-    "total_cases": 4,
-    "avg_temperature": 20.6
+    "total_cases": 9,
+    "avg_temperature": 21.6
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "CUBA · ATAQUE · EUA",
+      "topic": "BANCO · CENTRAL · PIX",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e BBC News Brasil. Convergência lexical de 14% com divergência de enquadramento de 49%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 40% com divergência de enquadramento de 35%.",
       "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
-        "title": "Trump ameaça novo ataque a Cuba e diz que 'todas as opções estão na mesa'; acompanhe",
-        "published": "",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+        "title": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+        "published": "Tue, 29 Dec 2026 14:55:53 -0000",
         "analysis": {
-          "sentiment": -0.883,
-          "temperature": 67,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.214,
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+        "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+        "published": "Mon, 28 Dec 2026 18:08:00 -0300",
+        "analysis": {
+          "sentiment": 0.767,
+          "temperature": 38,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.1,
           "triggers": [
             {
-              "word": "ameaça",
-              "type": "alarme"
+              "word": "proteção",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "proteção"
+          ],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 40,
+        "divergence": 35,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 28,
+        "shared_terms": [
+          "banco",
+          "central",
+          "pix"
+        ],
+        "exclusive_a": [
+          "autorização",
+          "empréstimo",
+          "exigir",
+          "oferecer",
+          "prévia"
+        ],
+        "exclusive_b": [
+          "amplia",
+          "consumidor",
+          "empréstimos",
+          "proteção"
+        ]
+      }
+    },
+    {
+      "id": "CASE-002",
+      "topic": "DESEMPREGO · MENOR · TAXA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 42% com divergência de enquadramento de 34%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+        "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+        "published": "Tue, 29 Dec 2026 12:00:23 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 12,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.143,
+          "triggers": [
+            {
+              "word": "desemprego",
+              "type": "negativo"
             },
             {
-              "word": "ataque",
+              "word": "recorde",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "recorde"
+          ],
+          "negative_hits": [
+            "desemprego"
+          ]
+        }
+      },
+      "right": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+        "title": "Desemprego cai para 5%, menor taxa desde 2012",
+        "published": "Tue, 29 Dec 2026 10:17:00 -0300",
+        "analysis": {
+          "sentiment": -0.767,
+          "temperature": 38,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.167,
+          "triggers": [
+            {
+              "word": "desemprego",
               "type": "negativo"
             }
           ],
           "positive_hits": [],
           "negative_hits": [
-            "ameaça",
-            "ataque"
+            "desemprego"
           ]
         }
       },
+      "metrics": {
+        "convergence": 42,
+        "divergence": 34,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 26,
+        "shared_terms": [
+          "desemprego",
+          "menor",
+          "taxa"
+        ],
+        "exclusive_a": [
+          "bate",
+          "fica",
+          "novembro",
+          "ocupação",
+          "recorde",
+          "série"
+        ],
+        "exclusive_b": [
+          "cai",
+          "desde"
+        ]
+      }
+    },
+    {
+      "id": "CASE-003",
+      "topic": "ALTA · IGP · FECHA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 3%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+        "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+        "published": "Tue, 29 Dec 2026 11:08:04 -0000",
+        "analysis": {
+          "sentiment": 0.767,
+          "temperature": 56,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.1,
+          "triggers": [
+            {
+              "word": "alta",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "alta"
+          ],
+          "negative_hits": []
+        }
+      },
       "right": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
-        "title": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
-        "published": "Mon, 28 Dec 2026 16:56:06 GMT",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
+        "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
+        "published": "Sun, 27 Dec 2026 15:24:00 -0300",
+        "analysis": {
+          "sentiment": 0.767,
+          "temperature": 48,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.091,
+          "triggers": [
+            {
+              "word": "alta",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "alta"
+          ],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 15,
+        "divergence": 3,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 8,
+        "shared_terms": [
+          "alta"
+        ],
+        "exclusive_a": [
+          "aluguel",
+          "fecha",
+          "igp",
+          "subir",
+          "valor"
+        ],
+        "exclusive_b": [
+          "autônomos",
+          "cnpj",
+          "emitirem",
+          "prazo",
+          "renda",
+          "técnico"
+        ]
+      }
+    },
+    {
+      "id": "CASE-004",
+      "topic": "CELULAR · VEJA · MULTAS",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 25% com divergência de enquadramento de 5%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+        "title": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+        "published": "Tue, 29 Dec 2026 06:00:19 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/minhas-financas/a-empresa-esta-depositando-o-seu-fgts-corretamente-veja-como-acompanhar-pelo-celular/",
+        "title": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
+        "published": "Tue, 29 Dec 2026 15:30:00 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 18,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 25,
+        "divergence": 5,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 13,
+        "shared_terms": [
+          "celular",
+          "veja"
+        ],
+        "exclusive_a": [
+          "avisos",
+          "correio",
+          "enviados",
+          "muda",
+          "multas",
+          "substituir"
+        ],
+        "exclusive_b": [
+          "acompanhar",
+          "corretamente",
+          "depositando",
+          "empresa",
+          "fgts"
+        ]
+      }
+    },
+    {
+      "id": "CASE-005",
+      "topic": "ENTENDA · SAIBA · REGRAS",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 2%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
+        "title": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
+        "published": "Tue, 29 Dec 2026 03:00:00 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/argentina-prepara-venda-de-cidadania-por-us-500-mil-entenda-as-regras/",
+        "title": "Argentina prepara venda de cidadania por US$ 500 mil; entenda as regras",
+        "published": "Tue, 29 Dec 2026 15:51:54 +0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 10,
@@ -57,32 +326,105 @@
       },
       "metrics": {
         "convergence": 14,
-        "divergence": 49,
-        "sentiment_delta": 0.883,
-        "temperature_delta": 57,
+        "divergence": 2,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 5,
         "shared_terms": [
-          "cuba"
+          "entenda"
         ],
         "exclusive_a": [
-          "acompanhe",
-          "ameaça",
-          "ataque",
-          "mesa",
-          "novo",
-          "opções"
+          "bolão",
+          "funciona",
+          "jogar",
+          "mega",
+          "saiba",
+          "virada"
         ],
         "exclusive_b": [
-          "agora",
-          "bombardearam",
-          "eua",
-          "objetivos",
-          "sabe"
+          "argentina",
+          "cidadania",
+          "mil",
+          "prepara",
+          "regras",
+          "venda"
         ]
       }
     },
     {
-      "id": "CASE-002",
-      "topic": "VEJA · COMEÇA · QUAIS",
+      "id": "CASE-006",
+      "topic": "CUBA · ATAQUE · EUA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 12% com divergência de enquadramento de 44%.",
+      "left": {
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo?at_medium=RSS&at_campaign=rss",
+        "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+        "published": "Mon, 28 Dec 2026 23:12:17 GMT",
+        "analysis": {
+          "sentiment": -0.767,
+          "temperature": 60,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.167,
+          "triggers": [
+            {
+              "word": "inédito",
+              "type": "intensificador"
+            },
+            {
+              "word": "ataque",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "ataque"
+          ]
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+        "title": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
+        "published": "Tue, 29 Dec 2026 16:01:21 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 12,
+        "divergence": 44,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 55,
+        "shared_terms": [
+          "cuba"
+        ],
+        "exclusive_a": [
+          "américa",
+          "ataque",
+          "brasil",
+          "direto",
+          "eua",
+          "inédito"
+        ],
+        "exclusive_b": [
+          "cai",
+          "dólar",
+          "estados",
+          "hoje",
+          "refletindo",
+          "tensões"
+        ]
+      }
+    },
+    {
+      "id": "CASE-007",
+      "topic": "QUAIS · SERÃO · IMPOSTO",
       "category": "CONVERGÊNCIA DETECTADA",
       "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 24% com divergência de enquadramento de 2%.",
       "left": {
@@ -143,18 +485,18 @@
       }
     },
     {
-      "id": "CASE-003",
-      "topic": "MIL · ANPD · ABRE",
+      "id": "CASE-008",
+      "topic": "ANOS · AEROPORTO · CAMPO",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre Agência Brasil e BBC News Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
       "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
-        "title": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
-        "published": "Mon, 28 Dec 2026 03:00:01 -0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
+        "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
+        "published": "Mon, 28 Dec 2026 18:44:00 -0300",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 10,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -163,10 +505,10 @@
         }
       },
       "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-        "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-        "published": "Thu, 24 Dec 2026 14:28:00 -0300",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
+        "title": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
+        "published": "Tue, 29 Dec 2026 10:26:41 GMT",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -179,63 +521,65 @@
       },
       "metrics": {
         "convergence": 14,
-        "divergence": 2,
+        "divergence": 0,
         "sentiment_delta": 0.0,
-        "temperature_delta": 5,
+        "temperature_delta": 0,
         "shared_terms": [
-          "mil"
+          "anos"
         ],
         "exclusive_a": [
-          "abre",
-          "anpd",
-          "concurso",
-          "inscrições",
-          "participar",
-          "primeiro"
+          "aeroporto",
+          "campo",
+          "comerciais",
+          "marte",
+          "retoma",
+          "voos"
         ],
         "exclusive_b": [
-          "atendimentos",
-          "barcos",
-          "fazem",
-          "previdência"
+          "ano",
+          "inspirou",
+          "jovem",
+          "livros",
+          "misteriosa",
+          "morte"
         ]
       }
     },
     {
-      "id": "CASE-004",
-      "topic": "RENDA · AUTÔNOMOS · ALTA",
+      "id": "CASE-009",
+      "topic": "BANCO · BRASIL · ANUNCIA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 40%.",
+      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 27% com divergência de enquadramento de 31%.",
       "left": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-        "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-        "published": "Sun, 27 Dec 2026 15:24:00 -0300",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+        "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+        "published": "Sun, 27 Dec 2026 11:00:00 -0300",
         "analysis": {
           "sentiment": 0.767,
-          "temperature": 48,
+          "temperature": 38,
           "label": "OTIMISTA / POSITIVO",
           "intensity_density": 0.083,
           "triggers": [
             {
-              "word": "alta",
+              "word": "apoio",
               "type": "positivo"
             }
           ],
           "positive_hits": [
-            "alta"
+            "apoio"
           ],
           "negative_hits": []
         }
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/binance-2027-renda-fixa-regulacao/",
-        "title": "Regulação e renda fixa: o que a Binance planeja para o Brasil em 2027",
-        "published": "Mon, 28 Dec 2026 18:01:31 +0000",
+        "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+        "title": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
+        "published": "Tue, 29 Dec 2026 15:58:05 +0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 20,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -244,27 +588,28 @@
         }
       },
       "metrics": {
-        "convergence": 14,
-        "divergence": 40,
+        "convergence": 27,
+        "divergence": 31,
         "sentiment_delta": 0.767,
-        "temperature_delta": 43,
+        "temperature_delta": 18,
         "shared_terms": [
-          "renda"
+          "banco",
+          "brasil"
         ],
         "exclusive_a": [
-          "alta",
-          "autônomos",
-          "cnpj",
-          "emitirem",
-          "março",
-          "prazo"
+          "anuncia",
+          "apoio",
+          "chuvas",
+          "pacote",
+          "vítimas"
         ],
         "exclusive_b": [
-          "binance",
-          "brasil",
-          "fixa",
-          "planeja",
-          "regulação"
+          "ações",
+          "bbas",
+          "ceo",
+          "notícia",
+          "novo",
+          "sobem"
         ]
       }
     }
