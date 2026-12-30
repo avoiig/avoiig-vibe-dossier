@@ -1,26 +1,48 @@
 {
-  "generated_at": "2026-12-29T16:13:06.668610+00:00",
+  "generated_at": "2026-12-30T15:46:05.376355+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
     "total_cases": 9,
-    "avg_temperature": 21.6
+    "avg_temperature": 20.2
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "BANCO · CENTRAL · PIX",
+      "topic": "BRASIL · MIL · EMPREGOS",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 40% com divergência de enquadramento de 35%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 41% com divergência de enquadramento de 36%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
-        "title": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
-        "published": "Tue, 29 Dec 2026 14:55:53 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+        "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+        "published": "Wed, 30 Dec 2026 13:37:23 -0000",
+        "analysis": {
+          "sentiment": -0.767,
+          "temperature": 38,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.062,
+          "triggers": [
+            {
+              "word": "pior",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "pior"
+          ]
+        }
+      },
+      "right": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+        "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+        "published": "Wed, 30 Dec 2026 12:08:00 -0300",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 10,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -28,73 +50,49 @@
           "negative_hits": []
         }
       },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-        "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-        "published": "Mon, 28 Dec 2026 18:08:00 -0300",
-        "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.1,
-          "triggers": [
-            {
-              "word": "proteção",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "proteção"
-          ],
-          "negative_hits": []
-        }
-      },
       "metrics": {
-        "convergence": 40,
-        "divergence": 35,
+        "convergence": 41,
+        "divergence": 36,
         "sentiment_delta": 0.767,
-        "temperature_delta": 28,
+        "temperature_delta": 33,
         "shared_terms": [
-          "banco",
-          "central",
-          "pix"
+          "brasil",
+          "empregos",
+          "mil",
+          "novembro"
         ],
         "exclusive_a": [
-          "autorização",
-          "empréstimo",
-          "exigir",
-          "oferecer",
-          "prévia"
+          "desde",
+          "fecha",
+          "formais",
+          "ministério",
+          "mês",
+          "pior"
         ],
         "exclusive_b": [
-          "amplia",
-          "consumidor",
-          "empréstimos",
-          "proteção"
+          "ano",
+          "perde",
+          "positivo",
+          "saldo"
         ]
       }
     },
     {
       "id": "CASE-002",
-      "topic": "DESEMPREGO · MENOR · TAXA",
+      "topic": "DÉFICIT · NOVEMBRO · ANO",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 42% com divergência de enquadramento de 34%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 28% com divergência de enquadramento de 36%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
-        "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
-        "published": "Tue, 29 Dec 2026 12:00:23 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+        "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+        "published": "Wed, 30 Dec 2026 12:11:14 -0000",
         "analysis": {
-          "sentiment": 0.0,
-          "temperature": 12,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.143,
+          "sentiment": 0.767,
+          "temperature": 38,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.062,
           "triggers": [
-            {
-              "word": "desemprego",
-              "type": "negativo"
-            },
             {
               "word": "recorde",
               "type": "positivo"
@@ -103,70 +101,76 @@
           "positive_hits": [
             "recorde"
           ],
-          "negative_hits": [
-            "desemprego"
-          ]
+          "negative_hits": []
         }
       },
       "right": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-        "title": "Desemprego cai para 5%, menor taxa desde 2012",
-        "published": "Tue, 29 Dec 2026 10:17:00 -0300",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+        "title": "Déficit do Governo Central cai 55% em novembro",
+        "published": "Tue, 29 Dec 2026 16:00:00 -0300",
         "analysis": {
-          "sentiment": -0.767,
-          "temperature": 38,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.167,
-          "triggers": [
-            {
-              "word": "desemprego",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "desemprego"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 42,
-        "divergence": 34,
+        "convergence": 28,
+        "divergence": 36,
         "sentiment_delta": 0.767,
-        "temperature_delta": 26,
+        "temperature_delta": 33,
         "shared_terms": [
-          "desemprego",
-          "menor",
-          "taxa"
+          "déficit",
+          "novembro"
         ],
         "exclusive_a": [
-          "bate",
-          "fica",
-          "novembro",
-          "ocupação",
-          "recorde",
-          "série"
+          "acumulam",
+          "ano",
+          "bilhões",
+          "dobro",
+          "estatais",
+          "federais"
         ],
         "exclusive_b": [
           "cai",
-          "desde"
+          "central",
+          "governo"
         ]
       }
     },
     {
       "id": "CASE-003",
-      "topic": "ALTA · IGP · FECHA",
+      "topic": "DIA · LEI · DEZEMBRO",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 3%.",
+      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 0% com divergência de enquadramento de 36%.",
       "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
-        "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
-        "published": "Tue, 29 Dec 2026 11:08:04 -0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+        "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+        "published": "Tue, 29 Dec 2026 19:58:00 -0300",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+        "title": "Dólar hoje recupera alta em dia de disputa pela Ptax",
+        "published": "Wed, 30 Dec 2026 15:24:41 +0000",
         "analysis": {
           "sentiment": 0.767,
-          "temperature": 56,
+          "temperature": 38,
           "label": "OTIMISTA / POSITIVO",
           "intensity_density": 0.1,
           "triggers": [
@@ -181,124 +185,116 @@
           "negative_hits": []
         }
       },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-        "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-        "published": "Sun, 27 Dec 2026 15:24:00 -0300",
-        "analysis": {
-          "sentiment": 0.767,
-          "temperature": 48,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.091,
-          "triggers": [
-            {
-              "word": "alta",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "alta"
-          ],
-          "negative_hits": []
-        }
-      },
       "metrics": {
-        "convergence": 15,
-        "divergence": 3,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 8,
-        "shared_terms": [
-          "alta"
-        ],
+        "convergence": 0,
+        "divergence": 36,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 33,
+        "shared_terms": [],
         "exclusive_a": [
-          "aluguel",
-          "fecha",
-          "igp",
-          "subir",
-          "valor"
+          "aciona",
+          "brasil",
+          "europeia",
+          "lei",
+          "reciprocidade",
+          "união"
         ],
         "exclusive_b": [
-          "autônomos",
-          "cnpj",
-          "emitirem",
-          "prazo",
-          "renda",
-          "técnico"
+          "alta",
+          "dia",
+          "disputa",
+          "dólar",
+          "hoje",
+          "ptax"
         ]
       }
     },
     {
       "id": "CASE-004",
-      "topic": "CELULAR · VEJA · MULTAS",
+      "topic": "ATA · FED · DÓLAR",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 25% com divergência de enquadramento de 5%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 50%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
-        "title": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
-        "published": "Tue, 29 Dec 2026 06:00:19 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+        "title": "Dólar opera em queda de olho em ata do Fed; Ibovespa avança",
+        "published": "Wed, 30 Dec 2026 12:00:11 -0000",
         "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
+          "sentiment": -0.767,
+          "temperature": 38,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.083,
+          "triggers": [
+            {
+              "word": "queda",
+              "type": "negativo"
+            }
+          ],
           "positive_hits": [],
-          "negative_hits": []
+          "negative_hits": [
+            "queda"
+          ]
         }
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/minhas-financas/a-empresa-esta-depositando-o-seu-fgts-corretamente-veja-como-acompanhar-pelo-celular/",
-        "title": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
-        "published": "Tue, 29 Dec 2026 15:30:00 +0000",
+        "url": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
+        "title": "Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed",
+        "published": "Wed, 30 Dec 2026 15:29:35 +0000",
         "analysis": {
-          "sentiment": 0.0,
-          "temperature": 18,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
+          "sentiment": 0.767,
+          "temperature": 38,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.077,
+          "triggers": [
+            {
+              "word": "estabilidade",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "estabilidade"
+          ],
           "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 25,
-        "divergence": 5,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 13,
+        "convergence": 24,
+        "divergence": 50,
+        "sentiment_delta": 1.534,
+        "temperature_delta": 0,
         "shared_terms": [
-          "celular",
-          "veja"
+          "ata",
+          "fed"
         ],
         "exclusive_a": [
-          "avisos",
-          "correio",
-          "enviados",
-          "muda",
-          "multas",
-          "substituir"
+          "avança",
+          "dólar",
+          "ibovespa",
+          "olho",
+          "opera",
+          "queda"
         ],
         "exclusive_b": [
-          "acompanhar",
-          "corretamente",
-          "depositando",
-          "empresa",
-          "fgts"
+          "bolsas",
+          "espera",
+          "estabilidade",
+          "nova",
+          "operam",
+          "perto"
         ]
       }
     },
     {
       "id": "CASE-005",
-      "topic": "ENTENDA · SAIBA · REGRAS",
+      "topic": "CUBA · ATAQUE · EUA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 17% com divergência de enquadramento de 43%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
-        "title": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
-        "published": "Tue, 29 Dec 2026 03:00:00 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
+        "title": "O conglomerado secreto que domina a economia de Cuba",
+        "published": "Wed, 30 Dec 2026 11:22:06 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -311,65 +307,15 @@
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/argentina-prepara-venda-de-cidadania-por-us-500-mil-entenda-as-regras/",
-        "title": "Argentina prepara venda de cidadania por US$ 500 mil; entenda as regras",
-        "published": "Tue, 29 Dec 2026 15:51:54 +0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 14,
-        "divergence": 2,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 5,
-        "shared_terms": [
-          "entenda"
-        ],
-        "exclusive_a": [
-          "bolão",
-          "funciona",
-          "jogar",
-          "mega",
-          "saiba",
-          "virada"
-        ],
-        "exclusive_b": [
-          "argentina",
-          "cidadania",
-          "mil",
-          "prepara",
-          "regras",
-          "venda"
-        ]
-      }
-    },
-    {
-      "id": "CASE-006",
-      "topic": "CUBA · ATAQUE · EUA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 12% com divergência de enquadramento de 44%.",
-      "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo?at_medium=RSS&at_campaign=rss",
-        "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-        "published": "Mon, 28 Dec 2026 23:12:17 GMT",
+        "url": "https://www.infomoney.com.br/mundo/especialistas-da-onu-chamam-ataque-dos-eua-a-cuba-de-agressao/",
+        "title": "Especialistas da ONU chamam ataque dos EUA a Cuba de agressão",
+        "published": "Wed, 30 Dec 2026 15:05:10 +0000",
         "analysis": {
           "sentiment": -0.767,
-          "temperature": 60,
+          "temperature": 58,
           "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.167,
+          "intensity_density": 0.1,
           "triggers": [
-            {
-              "word": "inédito",
-              "type": "intensificador"
-            },
             {
               "word": "ataque",
               "type": "negativo"
@@ -381,72 +327,40 @@
           ]
         }
       },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
-        "title": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
-        "published": "Tue, 29 Dec 2026 16:01:21 +0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
       "metrics": {
-        "convergence": 12,
-        "divergence": 44,
+        "convergence": 17,
+        "divergence": 43,
         "sentiment_delta": 0.767,
-        "temperature_delta": 55,
+        "temperature_delta": 53,
         "shared_terms": [
           "cuba"
         ],
         "exclusive_a": [
-          "américa",
-          "ataque",
-          "brasil",
-          "direto",
-          "eua",
-          "inédito"
+          "conglomerado",
+          "domina",
+          "economia",
+          "secreto"
         ],
         "exclusive_b": [
-          "cai",
-          "dólar",
-          "estados",
-          "hoje",
-          "refletindo",
-          "tensões"
+          "agressão",
+          "ataque",
+          "chamam",
+          "especialistas",
+          "eua",
+          "onu"
         ]
       }
     },
     {
-      "id": "CASE-007",
-      "topic": "QUAIS · SERÃO · IMPOSTO",
+      "id": "CASE-006",
+      "topic": "VEJA · LISTA · CARROS",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 24% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 4%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-        "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-        "published": "Mon, 28 Dec 2026 08:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-        "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-        "published": "Fri, 25 Dec 2026 17:05:00 -0300",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
+        "title": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
+        "published": "Wed, 30 Dec 2026 08:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 10,
@@ -457,126 +371,11 @@
           "negative_hits": []
         }
       },
-      "metrics": {
-        "convergence": 24,
-        "divergence": 2,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 5,
-        "shared_terms": [
-          "quais",
-          "serão"
-        ],
-        "exclusive_a": [
-          "cobrança",
-          "começa",
-          "imposto",
-          "pecado",
-          "produtos",
-          "taxados"
-        ],
-        "exclusive_b": [
-          "débitos",
-          "dívidas",
-          "entenda",
-          "mei",
-          "perdão",
-          "zerados"
-        ]
-      }
-    },
-    {
-      "id": "CASE-008",
-      "topic": "ANOS · AEROPORTO · CAMPO",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre Agência Brasil e BBC News Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
-      "left": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-        "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-        "published": "Mon, 28 Dec 2026 18:44:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
       "right": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
-        "title": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
-        "published": "Tue, 29 Dec 2026 10:26:41 GMT",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 14,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "anos"
-        ],
-        "exclusive_a": [
-          "aeroporto",
-          "campo",
-          "comerciais",
-          "marte",
-          "retoma",
-          "voos"
-        ],
-        "exclusive_b": [
-          "ano",
-          "inspirou",
-          "jovem",
-          "livros",
-          "misteriosa",
-          "morte"
-        ]
-      }
-    },
-    {
-      "id": "CASE-009",
-      "topic": "BANCO · BRASIL · ANUNCIA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 27% com divergência de enquadramento de 31%.",
-      "left": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-        "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-        "published": "Sun, 27 Dec 2026 11:00:00 -0300",
-        "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.083,
-          "triggers": [
-            {
-              "word": "apoio",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "apoio"
-          ],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
-        "title": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
-        "published": "Tue, 29 Dec 2026 15:58:05 +0000",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+        "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+        "published": "Wed, 30 Dec 2026 08:06:00 -0300",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 20,
@@ -588,28 +387,212 @@
         }
       },
       "metrics": {
-        "convergence": 27,
-        "divergence": 31,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 18,
+        "convergence": 15,
+        "divergence": 4,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 10,
         "shared_terms": [
-          "banco",
-          "brasil"
+          "veja"
+        ],
+        "exclusive_a": [
+          "carros",
+          "lista",
+          "maiores",
+          "malas",
+          "mil",
+          "porta"
+        ],
+        "exclusive_b": [
+          "lca",
+          "lci",
+          "muda",
+          "pagar",
+          "passam"
+        ]
+      }
+    },
+    {
+      "id": "CASE-007",
+      "topic": "NESTA · QUARTA · LEI",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 22% com divergência de enquadramento de 0%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+        "title": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+        "published": "Wed, 30 Dec 2026 03:00:01 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+        "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
+        "published": "Wed, 30 Dec 2026 07:27:00 -0300",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 22,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
+        "shared_terms": [
+          "nesta",
+          "quarta"
+        ],
+        "exclusive_a": [
+          "agro",
+          "antidesmatamento",
+          "brasileiro",
+          "começa",
+          "lei",
+          "muda"
+        ],
+        "exclusive_b": [
+          "abono",
+          "feira",
+          "prazo",
+          "salarial",
+          "saque",
+          "termina"
+        ]
+      }
+    },
+    {
+      "id": "CASE-008",
+      "topic": "DIÓGENES · ACIDENTE · LANCHA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 34% com divergência de enquadramento de 0%.",
+      "left": {
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+        "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+        "published": "Wed, 30 Dec 2026 15:40:03 GMT",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/brasil/policia-diz-que-lancha-de-acidente-que-matou-diogenes-nao-tinha-coletes-para-todos/",
+        "title": "Polícia diz que lancha de acidente que matou Diógenes não tinha coletes para todos",
+        "published": "Wed, 30 Dec 2026 15:35:31 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 34,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
+        "shared_terms": [
+          "acidente",
+          "diógenes",
+          "lancha"
+        ],
+        "exclusive_a": [
+          "búzios",
+          "deixou",
+          "goleiro",
+          "morre",
+          "outras",
+          "sabe"
+        ],
+        "exclusive_b": [
+          "coletes",
+          "matou",
+          "polícia",
+          "tinha"
+        ]
+      }
+    },
+    {
+      "id": "CASE-009",
+      "topic": "LULA · NOVO · ANUNCIA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 17% com divergência de enquadramento de 2%.",
+      "left": {
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+        "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
+        "published": "Sat, 26 Dec 2026 21:01:29 GMT",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/novo-embaixador-dos-eua-chega-ao-brasil-no-sabado-e-deve-participar-da-posse-de-lula/",
+        "title": "Novo embaixador dos EUA chega ao Brasil no sábado e deve participar da posse de Lula",
+        "published": "Wed, 30 Dec 2026 15:08:58 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 17,
+        "divergence": 2,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 5,
+        "shared_terms": [
+          "lula",
+          "novo"
         ],
         "exclusive_a": [
           "anuncia",
-          "apoio",
-          "chuvas",
-          "pacote",
-          "vítimas"
+          "bezerra",
+          "cidades",
+          "compor",
+          "fátima",
+          "kassab"
         ],
         "exclusive_b": [
-          "ações",
-          "bbas",
-          "ceo",
-          "notícia",
-          "novo",
-          "sobem"
+          "brasil",
+          "chega",
+          "deve",
+          "embaixador",
+          "eua",
+          "participar"
         ]
       }
     }
