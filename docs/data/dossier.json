@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-30T15:46:05.376355+00:00",
+  "generated_at": "2026-12-31T15:58:41.665673+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
-    "total_cases": 9,
-    "avg_temperature": 20.2
+    "total_cases": 8,
+    "avg_temperature": 13.0
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "BRASIL · MIL · EMPREGOS",
+      "topic": "DESONERAÇÃO · JANEIRO · GASOLINA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 41% com divergência de enquadramento de 36%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 39% com divergência de enquadramento de 36%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-        "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-        "published": "Wed, 30 Dec 2026 13:37:23 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+        "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10  por litro",
+        "published": "Thu, 31 Dec 2026 11:27:39 -0000",
         "analysis": {
-          "sentiment": -0.767,
+          "sentiment": 0.767,
           "temperature": 38,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.062,
+          "label": "OTIMISTA / POSITIVO",
+          "intensity_density": 0.059,
           "triggers": [
             {
-              "word": "pior",
-              "type": "negativo"
+              "word": "benefício",
+              "type": "positivo"
             }
           ],
-          "positive_hits": [],
-          "negative_hits": [
-            "pior"
-          ]
+          "positive_hits": [
+            "benefício"
+          ],
+          "negative_hits": []
         }
       },
       "right": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-        "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-        "published": "Wed, 30 Dec 2026 12:08:00 -0300",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+        "title": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+        "published": "Thu, 31 Dec 2026 11:52:00 -0300",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -51,64 +51,55 @@
         }
       },
       "metrics": {
-        "convergence": 41,
+        "convergence": 39,
         "divergence": 36,
         "sentiment_delta": 0.767,
         "temperature_delta": 33,
         "shared_terms": [
-          "brasil",
-          "empregos",
-          "mil",
-          "novembro"
+          "desoneração",
+          "gasolina",
+          "janeiro"
         ],
         "exclusive_a": [
-          "desde",
-          "fecha",
-          "formais",
-          "ministério",
-          "mês",
-          "pior"
+          "benefício",
+          "etanol",
+          "fim",
+          "governo",
+          "litro",
+          "mantém"
         ],
         "exclusive_b": [
-          "ano",
-          "perde",
-          "positivo",
-          "saldo"
+          "novo",
+          "prorrogada",
+          "valor"
         ]
       }
     },
     {
       "id": "CASE-002",
-      "topic": "DÉFICIT · NOVEMBRO · ANO",
+      "topic": "VEJA · MEI · TERÁ",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 28% com divergência de enquadramento de 36%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 2%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-        "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-        "published": "Wed, 30 Dec 2026 12:11:14 -0000",
+        "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+        "title": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+        "published": "Thu, 31 Dec 2026 08:00:00 -0000",
         "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.062,
-          "triggers": [
-            {
-              "word": "recorde",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "recorde"
-          ],
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
       "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-        "title": "Déficit do Governo Central cai 55% em novembro",
-        "published": "Tue, 29 Dec 2026 16:00:00 -0300",
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/japao-recebe-2027-com-show-de-2-027-drones-veja-imagens/",
+        "title": "Japão recebe 2027 com show de 2.027 drones; veja imagens",
+        "published": "Thu, 31 Dec 2026 15:45:22 +0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -120,39 +111,40 @@
         }
       },
       "metrics": {
-        "convergence": 28,
-        "divergence": 36,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 33,
+        "convergence": 14,
+        "divergence": 2,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 5,
         "shared_terms": [
-          "déficit",
-          "novembro"
+          "veja"
         ],
         "exclusive_a": [
-          "acumulam",
-          "ano",
-          "bilhões",
-          "dobro",
-          "estatais",
-          "federais"
+          "contribuição",
+          "maior",
+          "mei",
+          "mensal",
+          "novos",
+          "terá"
         ],
         "exclusive_b": [
-          "cai",
-          "central",
-          "governo"
+          "drones",
+          "imagens",
+          "japão",
+          "recebe",
+          "show"
         ]
       }
     },
     {
       "id": "CASE-003",
-      "topic": "DIA · LEI · DEZEMBRO",
+      "topic": "BRASIL · NOVAS · PICAPES",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 0% com divergência de enquadramento de 36%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 46%.",
       "left": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-        "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-        "published": "Tue, 29 Dec 2026 19:58:00 -0300",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+        "title": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
+        "published": "Thu, 31 Dec 2026 08:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -164,137 +156,119 @@
         }
       },
       "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
-        "title": "Dólar hoje recupera alta em dia de disputa pela Ptax",
-        "published": "Wed, 30 Dec 2026 15:24:41 +0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+        "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+        "published": "Wed, 30 Dec 2026 21:22:00 -0300",
         "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.1,
+          "sentiment": -0.767,
+          "temperature": 66,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.222,
           "triggers": [
             {
-              "word": "alta",
-              "type": "positivo"
+              "word": "alerta",
+              "type": "alarme"
             }
           ],
-          "positive_hits": [
-            "alta"
-          ],
-          "negative_hits": []
+          "positive_hits": [],
+          "negative_hits": [
+            "alerta"
+          ]
         }
       },
       "metrics": {
-        "convergence": 0,
-        "divergence": 36,
+        "convergence": 14,
+        "divergence": 46,
         "sentiment_delta": 0.767,
-        "temperature_delta": 33,
-        "shared_terms": [],
+        "temperature_delta": 61,
+        "shared_terms": [
+          "brasil"
+        ],
         "exclusive_a": [
-          "aciona",
-          "brasil",
-          "europeia",
-          "lei",
-          "reciprocidade",
-          "união"
+          "carros",
+          "confirmados",
+          "híbridos",
+          "novas",
+          "picapes",
+          "suvs"
         ],
         "exclusive_b": [
-          "alta",
-          "dia",
-          "disputa",
-          "dólar",
-          "hoje",
-          "ptax"
+          "aeronaves",
+          "alerta",
+          "eua",
+          "prejudica",
+          "tarifa"
         ]
       }
     },
     {
       "id": "CASE-004",
-      "topic": "ATA · FED · DÓLAR",
+      "topic": "TRUMP · EUA · LEI",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 50%.",
+      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 80% com divergência de enquadramento de 0%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
-        "title": "Dólar opera em queda de olho em ata do Fed; Ibovespa avança",
-        "published": "Wed, 30 Dec 2026 12:00:11 -0000",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+        "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+        "published": "Thu, 31 Dec 2026 05:42:25 -0000",
         "analysis": {
-          "sentiment": -0.767,
-          "temperature": 38,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.083,
-          "triggers": [
-            {
-              "word": "queda",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "queda"
-          ]
+          "negative_hits": []
         }
       },
       "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
-        "title": "Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed",
-        "published": "Wed, 30 Dec 2026 15:29:35 +0000",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump assina lei que proíbe venda de carros chineses nos EUA até 2042",
+        "published": "Thu, 31 Dec 2026 13:25:48 GMT",
         "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.077,
-          "triggers": [
-            {
-              "word": "estabilidade",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "estabilidade"
-          ],
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 24,
-        "divergence": 50,
-        "sentiment_delta": 1.534,
+        "convergence": 80,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
         "temperature_delta": 0,
         "shared_terms": [
-          "ata",
-          "fed"
+          "carros",
+          "chineses",
+          "eua",
+          "lei",
+          "proíbe",
+          "trump"
         ],
         "exclusive_a": [
-          "avança",
-          "dólar",
-          "ibovespa",
-          "olho",
-          "opera",
-          "queda"
+          "sanciona"
         ],
         "exclusive_b": [
-          "bolsas",
-          "espera",
-          "estabilidade",
-          "nova",
-          "operam",
-          "perto"
+          "assina",
+          "venda"
         ]
       }
     },
     {
       "id": "CASE-005",
-      "topic": "CUBA · ATAQUE · EUA",
+      "topic": "VIRADA · RÉVEILLON · PRAIA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 17% com divergência de enquadramento de 43%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
-        "title": "O conglomerado secreto que domina a economia de Cuba",
-        "published": "Wed, 30 Dec 2026 11:22:06 -0000",
+        "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+        "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+        "published": "Thu, 31 Dec 2026 05:00:01 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -306,64 +280,59 @@
         }
       },
       "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/especialistas-da-onu-chamam-ataque-dos-eua-a-cuba-de-agressao/",
-        "title": "Especialistas da ONU chamam ataque dos EUA a Cuba de agressão",
-        "published": "Wed, 30 Dec 2026 15:05:10 +0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+        "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+        "published": "Wed, 30 Dec 2026 19:51:00 -0300",
         "analysis": {
-          "sentiment": -0.767,
-          "temperature": 58,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.1,
-          "triggers": [
-            {
-              "word": "ataque",
-              "type": "negativo"
-            }
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
-          "negative_hits": [
-            "ataque"
-          ]
+          "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 17,
-        "divergence": 43,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 53,
+        "convergence": 14,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
         "shared_terms": [
-          "cuba"
+          "virada"
         ],
         "exclusive_a": [
-          "conglomerado",
-          "domina",
-          "economia",
-          "secreto"
+          "celular",
+          "praia",
+          "proteger",
+          "réveillon",
+          "shows",
+          "veja"
         ],
         "exclusive_b": [
-          "agressão",
-          "ataque",
-          "chamam",
-          "especialistas",
-          "eua",
-          "onu"
+          "bilhão",
+          "continua",
+          "mega",
+          "nova",
+          "prêmio",
+          "vale"
         ]
       }
     },
     {
       "id": "CASE-006",
-      "topic": "VEJA · LISTA · CARROS",
+      "topic": "CONCORDAR · ESTOU · CANSADA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 15% com divergência de enquadramento de 4%.",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 84% com divergência de enquadramento de 0%.",
       "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
-        "title": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
-        "published": "Wed, 30 Dec 2026 08:00:00 -0000",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+        "title": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
+        "published": "Thu, 31 Dec 2026 15:49:07 GMT",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 10,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -372,13 +341,13 @@
         }
       },
       "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-        "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-        "published": "Wed, 30 Dec 2026 08:06:00 -0300",
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
+        "title": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
+        "published": "Thu, 31 Dec 2026 15:55:00 +0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 20,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -387,40 +356,38 @@
         }
       },
       "metrics": {
-        "convergence": 15,
-        "divergence": 4,
+        "convergence": 84,
+        "divergence": 0,
         "sentiment_delta": 0.0,
-        "temperature_delta": 10,
+        "temperature_delta": 0,
         "shared_terms": [
-          "veja"
+          "cansada",
+          "concordar",
+          "estou",
+          "lula",
+          "marina",
+          "seria",
+          "viver"
         ],
         "exclusive_a": [
-          "carros",
-          "lista",
-          "maiores",
-          "malas",
-          "mil",
-          "porta"
+          "preterida"
         ],
         "exclusive_b": [
-          "lca",
-          "lci",
-          "muda",
-          "pagar",
-          "passam"
+          "cansei",
+          "rebate"
         ]
       }
     },
     {
       "id": "CASE-007",
-      "topic": "NESTA · QUARTA · LEI",
+      "topic": "ANO · NOVO · GOSTAMOS",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 22% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 27% com divergência de enquadramento de 0%.",
       "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
-        "title": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
-        "published": "Wed, 30 Dec 2026 03:00:01 -0000",
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
+        "title": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
+        "published": "Thu, 31 Dec 2026 15:01:38 GMT",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -432,10 +399,10 @@
         }
       },
       "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
-        "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
-        "published": "Wed, 30 Dec 2026 07:27:00 -0300",
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/russia-e-ucrania-iniciam-tregua-de-ano-novo-e-trocam-mais-700-prisioneiros/",
+        "title": "Rússia e Ucrânia iniciam trégua de Ano-Novo e trocam mais 700 prisioneiros",
+        "published": "Thu, 31 Dec 2026 14:38:17 +0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -447,42 +414,41 @@
         }
       },
       "metrics": {
-        "convergence": 22,
+        "convergence": 27,
         "divergence": 0,
         "sentiment_delta": 0.0,
         "temperature_delta": 0,
         "shared_terms": [
-          "nesta",
-          "quarta"
+          "ano",
+          "novo"
         ],
         "exclusive_a": [
-          "agro",
-          "antidesmatamento",
-          "brasileiro",
-          "começa",
-          "lei",
-          "muda"
+          "gostamos",
+          "janeiro",
+          "passarem",
+          "resoluções",
+          "tanto"
         ],
         "exclusive_b": [
-          "abono",
-          "feira",
-          "prazo",
-          "salarial",
-          "saque",
-          "termina"
+          "iniciam",
+          "prisioneiros",
+          "rússia",
+          "trocam",
+          "trégua",
+          "ucrânia"
         ]
       }
     },
     {
       "id": "CASE-008",
-      "topic": "DIÓGENES · ACIDENTE · LANCHA",
+      "topic": "MORTE · GOLEIRO · SANTOS",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 34% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 56% com divergência de enquadramento de 2%.",
       "left": {
         "source": "BBC News Brasil",
         "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
-        "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
-        "published": "Wed, 30 Dec 2026 15:40:03 GMT",
+        "title": "O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
+        "published": "Thu, 31 Dec 2026 01:10:16 GMT",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -495,104 +461,47 @@
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/brasil/policia-diz-que-lancha-de-acidente-que-matou-diogenes-nao-tinha-coletes-para-todos/",
-        "title": "Polícia diz que lancha de acidente que matou Diógenes não tinha coletes para todos",
-        "published": "Wed, 30 Dec 2026 15:35:31 +0000",
+        "url": "https://www.infomoney.com.br/politica/lula-lamenta-morte-de-goleiro-do-santos-em-acidente-de-lancha-e-muito-triste/",
+        "title": "Lula lamenta morte de goleiro do Santos em acidente de lancha: ‘é muito triste’",
+        "published": "Thu, 31 Dec 2026 14:49:32 +0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 12,
           "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
+          "intensity_density": 0.077,
+          "triggers": [
+            {
+              "word": "muito",
+              "type": "intensificador"
+            }
+          ],
           "positive_hits": [],
           "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 34,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "acidente",
-          "diógenes",
-          "lancha"
-        ],
-        "exclusive_a": [
-          "búzios",
-          "deixou",
-          "goleiro",
-          "morre",
-          "outras",
-          "sabe"
-        ],
-        "exclusive_b": [
-          "coletes",
-          "matou",
-          "polícia",
-          "tinha"
-        ]
-      }
-    },
-    {
-      "id": "CASE-009",
-      "topic": "LULA · NOVO · ANUNCIA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 17% com divergência de enquadramento de 2%.",
-      "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-        "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-        "published": "Sat, 26 Dec 2026 21:01:29 GMT",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/politica/novo-embaixador-dos-eua-chega-ao-brasil-no-sabado-e-deve-participar-da-posse-de-lula/",
-        "title": "Novo embaixador dos EUA chega ao Brasil no sábado e deve participar da posse de Lula",
-        "published": "Wed, 30 Dec 2026 15:08:58 +0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 17,
+        "convergence": 56,
         "divergence": 2,
         "sentiment_delta": 0.0,
-        "temperature_delta": 5,
+        "temperature_delta": 7,
         "shared_terms": [
-          "lula",
-          "novo"
+          "acidente",
+          "goleiro",
+          "lancha",
+          "morte",
+          "santos"
         ],
         "exclusive_a": [
-          "anuncia",
-          "bezerra",
-          "cidades",
-          "compor",
-          "fátima",
-          "kassab"
+          "deixou",
+          "diógenes",
+          "outras",
+          "sabe",
+          "vítimas"
         ],
         "exclusive_b": [
-          "brasil",
-          "chega",
-          "deve",
-          "embaixador",
-          "eua",
-          "participar"
+          "lamenta",
+          "lula",
+          "triste"
         ]
       }
     }
