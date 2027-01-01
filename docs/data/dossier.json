@@ -1,37 +1,153 @@
 {
-  "generated_at": "2026-12-31T15:58:41.665673+00:00",
+  "generated_at": "2027-01-01T16:22:11.130214+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
     "total_cases": 8,
-    "avg_temperature": 13.0
+    "avg_temperature": 10.2
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "DESONERAÇÃO · JANEIRO · GASOLINA",
+      "topic": "MEGA · VIRADA · VEJA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 39% com divergência de enquadramento de 36%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 1%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
-        "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10  por litro",
-        "published": "Thu, 31 Dec 2026 11:27:39 -0000",
+        "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+        "title": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+        "published": "Fri, 01 Jan 2027 14:13:24 -0000",
         "analysis": {
-          "sentiment": 0.767,
-          "temperature": 38,
-          "label": "OTIMISTA / POSITIVO",
-          "intensity_density": 0.059,
-          "triggers": [
-            {
-              "word": "benefício",
-              "type": "positivo"
-            }
-          ],
-          "positive_hits": [
-            "benefício"
-          ],
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/onde-investir/nao-ganhou-na-mega-da-virada-veja-quanto-teria-se-investisse-a-aposta-desde-2009/",
+        "title": "Não ganhou na Mega da Virada? Veja quanto teria se investisse a aposta desde 2009",
+        "published": "Fri, 01 Jan 2027 15:20:14 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 8,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 24,
+        "divergence": 1,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 3,
+        "shared_terms": [
+          "mega",
+          "virada"
+        ],
+        "exclusive_a": [
+          "apostas",
+          "confira",
+          "ganharam",
+          "números",
+          "sete",
+          "sorteados"
+        ],
+        "exclusive_b": [
+          "aposta",
+          "desde",
+          "ganhou",
+          "investisse",
+          "quanto",
+          "teria"
+        ]
+      }
+    },
+    {
+      "id": "CASE-002",
+      "topic": "ANO · NOVO · REGRAS",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 22% com divergência de enquadramento de 1%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+        "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+        "published": "Fri, 01 Jan 2027 06:00:00 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
+        "title": "Bebeu na festa de Ano Novo? O que comer para evitar a ressaca",
+        "published": "Thu, 31 Dec 2026 13:29:22 GMT",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 8,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 22,
+        "divergence": 1,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 3,
+        "shared_terms": [
+          "ano",
+          "novo"
+        ],
+        "exclusive_a": [
+          "aposentar",
+          "autônomos",
+          "empresas",
+          "meis",
+          "muda",
+          "novas"
+        ],
+        "exclusive_b": [
+          "bebeu",
+          "comer",
+          "evitar",
+          "festa",
+          "ressaca"
+        ]
+      }
+    },
+    {
+      "id": "CASE-003",
+      "topic": "JANEIRO · BOLSA · FAMÍLIA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+        "title": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
           "negative_hits": []
         }
       },
@@ -51,24 +167,24 @@
         }
       },
       "metrics": {
-        "convergence": 39,
-        "divergence": 36,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 33,
+        "convergence": 14,
+        "divergence": 0,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 0,
         "shared_terms": [
-          "desoneração",
-          "gasolina",
           "janeiro"
         ],
         "exclusive_a": [
-          "benefício",
-          "etanol",
-          "fim",
-          "governo",
-          "litro",
-          "mantém"
+          "bolsa",
+          "calendário",
+          "completo",
+          "datas",
+          "família",
+          "pagamento"
         ],
         "exclusive_b": [
+          "desoneração",
+          "gasolina",
           "novo",
           "prorrogada",
           "valor"
@@ -76,18 +192,18 @@
       }
     },
     {
-      "id": "CASE-002",
-      "topic": "VEJA · MEI · TERÁ",
+      "id": "CASE-004",
+      "topic": "NOVAS · SIMPLES · NACIONAL",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 2%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
-        "title": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
-        "published": "Thu, 31 Dec 2026 08:00:00 -0000",
+        "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
+        "title": "Simples Nacional muda em 2027: veja as novas regras para empresas",
+        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 10,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -96,13 +212,13 @@
         }
       },
       "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/japao-recebe-2027-com-show-de-2-027-drones-veja-imagens/",
-        "title": "Japão recebe 2027 com show de 2.027 drones; veja imagens",
-        "published": "Thu, 31 Dec 2026 15:45:22 +0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+        "title": "ONS prepara novas medidas para controlar excedente de energia",
+        "published": "Thu, 31 Dec 2026 14:12:00 -0300",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -116,162 +232,39 @@
         "sentiment_delta": 0.0,
         "temperature_delta": 5,
         "shared_terms": [
+          "novas"
+        ],
+        "exclusive_a": [
+          "empresas",
+          "muda",
+          "nacional",
+          "regras",
+          "simples",
           "veja"
         ],
-        "exclusive_a": [
-          "contribuição",
-          "maior",
-          "mei",
-          "mensal",
-          "novos",
-          "terá"
-        ],
         "exclusive_b": [
-          "drones",
-          "imagens",
-          "japão",
-          "recebe",
-          "show"
-        ]
-      }
-    },
-    {
-      "id": "CASE-003",
-      "topic": "BRASIL · NOVAS · PICAPES",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 46%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
-        "title": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
-        "published": "Thu, 31 Dec 2026 08:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-        "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-        "published": "Wed, 30 Dec 2026 21:22:00 -0300",
-        "analysis": {
-          "sentiment": -0.767,
-          "temperature": 66,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.222,
-          "triggers": [
-            {
-              "word": "alerta",
-              "type": "alarme"
-            }
-          ],
-          "positive_hits": [],
-          "negative_hits": [
-            "alerta"
-          ]
-        }
-      },
-      "metrics": {
-        "convergence": 14,
-        "divergence": 46,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 61,
-        "shared_terms": [
-          "brasil"
-        ],
-        "exclusive_a": [
-          "carros",
-          "confirmados",
-          "híbridos",
-          "novas",
-          "picapes",
-          "suvs"
-        ],
-        "exclusive_b": [
-          "aeronaves",
-          "alerta",
-          "eua",
-          "prejudica",
-          "tarifa"
-        ]
-      }
-    },
-    {
-      "id": "CASE-004",
-      "topic": "TRUMP · EUA · LEI",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 80% com divergência de enquadramento de 0%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
-        "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
-        "published": "Thu, 31 Dec 2026 05:42:25 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
-        "title": "Trump assina lei que proíbe venda de carros chineses nos EUA até 2042",
-        "published": "Thu, 31 Dec 2026 13:25:48 GMT",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 80,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "carros",
-          "chineses",
-          "eua",
-          "lei",
-          "proíbe",
-          "trump"
-        ],
-        "exclusive_a": [
-          "sanciona"
-        ],
-        "exclusive_b": [
-          "assina",
-          "venda"
+          "controlar",
+          "energia",
+          "excedente",
+          "medidas",
+          "ons",
+          "prepara"
         ]
       }
     },
     {
       "id": "CASE-005",
-      "topic": "VIRADA · RÉVEILLON · PRAIA",
+      "topic": "MEI · DÍVIDAS · ENTENDA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 21% com divergência de enquadramento de 0%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
-        "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-        "published": "Thu, 31 Dec 2026 05:00:01 -0000",
+        "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
+        "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -281,12 +274,12 @@
       },
       "right": {
         "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
-        "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-        "published": "Wed, 30 Dec 2026 19:51:00 -0300",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+        "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+        "published": "Thu, 31 Dec 2026 14:06:00 -0300",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -295,44 +288,45 @@
         }
       },
       "metrics": {
-        "convergence": 14,
+        "convergence": 21,
         "divergence": 0,
         "sentiment_delta": 0.0,
         "temperature_delta": 0,
         "shared_terms": [
-          "virada"
+          "dívidas",
+          "mei"
         ],
         "exclusive_a": [
-          "celular",
-          "praia",
-          "proteger",
-          "réveillon",
-          "shows",
-          "veja"
+          "aumento",
+          "concessão",
+          "contribuição",
+          "entenda",
+          "maior",
+          "mil"
         ],
         "exclusive_b": [
-          "bilhão",
-          "continua",
-          "mega",
-          "nova",
-          "prêmio",
-          "vale"
+          "automaticamente",
+          "desta",
+          "partir",
+          "perdoadas",
+          "serão",
+          "sexta"
         ]
       }
     },
     {
       "id": "CASE-006",
-      "topic": "CONCORDAR · ESTOU · CANSADA",
+      "topic": "SEXTA · NESTA · FEIRA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 84% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 31% com divergência de enquadramento de 1%.",
       "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
-        "title": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
-        "published": "Thu, 31 Dec 2026 15:49:07 GMT",
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-que-horas-sera-o-sorteio-nesta-sexta-feira.ghtml",
+        "title": "Mega da Virada 2026: que horas será o sorteio nesta sexta-feira?",
+        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 8,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -341,10 +335,10 @@
         }
       },
       "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
-        "title": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
-        "published": "Thu, 31 Dec 2026 15:55:00 +0000",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+        "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+        "published": "Fri, 01 Jan 2027 11:17:00 -0300",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -356,41 +350,42 @@
         }
       },
       "metrics": {
-        "convergence": 84,
-        "divergence": 0,
+        "convergence": 31,
+        "divergence": 1,
         "sentiment_delta": 0.0,
-        "temperature_delta": 0,
+        "temperature_delta": 3,
         "shared_terms": [
-          "cansada",
-          "concordar",
-          "estou",
-          "lula",
-          "marina",
-          "seria",
-          "viver"
+          "nesta",
+          "sexta"
         ],
         "exclusive_a": [
-          "preterida"
+          "feira",
+          "horas",
+          "mega",
+          "sorteio",
+          "virada"
         ],
         "exclusive_b": [
-          "cansei",
-          "rebate"
+          "mínimo",
+          "passa",
+          "salário",
+          "valer"
         ]
       }
     },
     {
       "id": "CASE-007",
-      "topic": "ANO · NOVO · GOSTAMOS",
+      "topic": "EUA · CUBA · AMÉRICA",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 27% com divergência de enquadramento de 0%.",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 38%.",
       "left": {
         "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
-        "title": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
-        "published": "Thu, 31 Dec 2026 15:01:38 GMT",
+        "url": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo?at_medium=RSS&at_campaign=rss",
+        "title": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba",
+        "published": "Fri, 01 Jan 2027 10:43:43 GMT",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 5,
+          "temperature": 10,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -400,55 +395,62 @@
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/russia-e-ucrania-iniciam-tregua-de-ano-novo-e-trocam-mais-700-prisioneiros/",
-        "title": "Rússia e Ucrânia iniciam trégua de Ano-Novo e trocam mais 700 prisioneiros",
-        "published": "Thu, 31 Dec 2026 14:38:17 +0000",
+        "url": "https://www.infomoney.com.br/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
+        "title": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições",
+        "published": "Fri, 01 Jan 2027 15:47:00 +0000",
         "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
+          "sentiment": -0.767,
+          "temperature": 48,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.071,
+          "triggers": [
+            {
+              "word": "ataque",
+              "type": "negativo"
+            }
+          ],
           "positive_hits": [],
-          "negative_hits": []
+          "negative_hits": [
+            "ataque"
+          ]
         }
       },
       "metrics": {
-        "convergence": 27,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
+        "convergence": 24,
+        "divergence": 38,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 38,
         "shared_terms": [
-          "ano",
-          "novo"
+          "cuba",
+          "eua"
         ],
         "exclusive_a": [
-          "gostamos",
-          "janeiro",
-          "passarem",
-          "resoluções",
-          "tanto"
+          "américa",
+          "causa",
+          "dividir",
+          "latina",
+          "volta"
         ],
         "exclusive_b": [
-          "iniciam",
-          "prisioneiros",
-          "rússia",
-          "trocam",
-          "trégua",
-          "ucrânia"
+          "ataque",
+          "castro",
+          "condições",
+          "diálogo",
+          "quer",
+          "raúl"
         ]
       }
     },
     {
       "id": "CASE-008",
-      "topic": "MORTE · GOLEIRO · SANTOS",
+      "topic": "DIÓGENES · SANTOS · FAMILIARES",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 56% com divergência de enquadramento de 2%.",
+      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 40% com divergência de enquadramento de 0%.",
       "left": {
         "source": "BBC News Brasil",
         "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
-        "title": "O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
-        "published": "Thu, 31 Dec 2026 01:10:16 GMT",
+        "title": "Diógenes, goleiro do Santos morto em acidente de lancha, é velado por familiares",
+        "published": "Fri, 01 Jan 2027 10:55:31 GMT",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -461,47 +463,41 @@
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/politica/lula-lamenta-morte-de-goleiro-do-santos-em-acidente-de-lancha-e-muito-triste/",
-        "title": "Lula lamenta morte de goleiro do Santos em acidente de lancha: ‘é muito triste’",
-        "published": "Thu, 31 Dec 2026 14:49:32 +0000",
+        "url": "https://www.infomoney.com.br/brasil/diogenes-e-familiares-sao-velados-em-santos-eterno-menino-da-vila/",
+        "title": "Diógenes e familiares são velados em Santos: ‘Eterno Menino da Vila’",
+        "published": "Fri, 01 Jan 2027 16:01:00 +0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 12,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.077,
-          "triggers": [
-            {
-              "word": "muito",
-              "type": "intensificador"
-            }
-          ],
+          "intensity_density": 0.0,
+          "triggers": [],
           "positive_hits": [],
           "negative_hits": []
         }
       },
       "metrics": {
-        "convergence": 56,
-        "divergence": 2,
+        "convergence": 40,
+        "divergence": 0,
         "sentiment_delta": 0.0,
-        "temperature_delta": 7,
+        "temperature_delta": 0,
         "shared_terms": [
-          "acidente",
-          "goleiro",
-          "lancha",
-          "morte",
+          "diógenes",
+          "familiares",
           "santos"
         ],
         "exclusive_a": [
-          "deixou",
-          "diógenes",
-          "outras",
-          "sabe",
-          "vítimas"
+          "acidente",
+          "goleiro",
+          "lancha",
+          "morto",
+          "velado"
         ],
         "exclusive_b": [
-          "lamenta",
-          "lula",
-          "triste"
+          "eterno",
+          "menino",
+          "velados",
+          "vila"
         ]
       }
     }
