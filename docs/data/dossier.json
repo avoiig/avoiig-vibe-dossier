@@ -1,23 +1,96 @@
 {
-  "generated_at": "2027-01-01T16:22:11.130214+00:00",
+  "generated_at": "2027-01-02T15:04:40.146302+00:00",
   "mode": "LIVE_RSS",
   "stats": {
     "total_headlines": 44,
     "total_sources": 4,
-    "total_cases": 8,
-    "avg_temperature": 10.2
+    "total_cases": 5,
+    "avg_temperature": 18.4
   },
   "cases": [
     {
       "id": "CASE-001",
-      "topic": "MEGA · VIRADA · VEJA",
+      "topic": "ORIENTE · MÉDIO · CONFLITO",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 1%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 25% com divergência de enquadramento de 50%.",
       "left": {
         "source": "G1 Economia",
-        "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
-        "title": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-        "published": "Fri, 01 Jan 2027 14:13:24 -0000",
+        "url": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
+        "title": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+        "published": "Sat, 02 Jan 2027 14:14:59 -0000",
+        "analysis": {
+          "sentiment": -0.883,
+          "temperature": 67,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.231,
+          "triggers": [
+            {
+              "word": "alerta",
+              "type": "alarme"
+            },
+            {
+              "word": "conflito",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "alerta",
+            "conflito"
+          ]
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/macron-ataques-ao-ira-agravam-instabilidade-no-oriente-medio/",
+        "title": "Macron: ‘Ataques ao Irã agravam instabilidade no Oriente Médio’",
+        "published": "Sat, 02 Jan 2027 13:37:04 +0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "metrics": {
+        "convergence": 25,
+        "divergence": 50,
+        "sentiment_delta": 0.883,
+        "temperature_delta": 62,
+        "shared_terms": [
+          "médio",
+          "oriente"
+        ],
+        "exclusive_a": [
+          "alerta",
+          "conflito",
+          "deixar",
+          "economista",
+          "mundo",
+          "perto"
+        ],
+        "exclusive_b": [
+          "agravam",
+          "ataques",
+          "instabilidade",
+          "irã",
+          "macron"
+        ]
+      }
+    },
+    {
+      "id": "CASE-002",
+      "topic": "REDUZ · PREÇO · PETROBRAS",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 15% com divergência de enquadramento de 9%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+        "title": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+        "published": "Sat, 02 Jan 2027 12:12:11 -0000",
         "analysis": {
           "sentiment": 0.0,
           "temperature": 5,
@@ -30,12 +103,70 @@
       },
       "right": {
         "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/onde-investir/nao-ganhou-na-mega-da-virada-veja-quanto-teria-se-investisse-a-aposta-desde-2009/",
-        "title": "Não ganhou na Mega da Virada? Veja quanto teria se investisse a aposta desde 2009",
-        "published": "Fri, 01 Jan 2027 15:20:14 +0000",
+        "url": "https://www.infomoney.com.br/business/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
+        "title": "GPA conclui recuperação extrajudicial (RE) e reduz dívida líquida em R$ 2,1 bi",
+        "published": "Sat, 02 Jan 2027 14:19:37 +0000",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 8,
+          "temperature": 32,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.2,
+          "triggers": [
+            {
+              "word": "dívida",
+              "type": "negativo"
+            },
+            {
+              "word": "recuperação",
+              "type": "positivo"
+            }
+          ],
+          "positive_hits": [
+            "recuperação"
+          ],
+          "negative_hits": [
+            "dívida"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 15,
+        "divergence": 9,
+        "sentiment_delta": 0.0,
+        "temperature_delta": 27,
+        "shared_terms": [
+          "reduz"
+        ],
+        "exclusive_a": [
+          "aviação",
+          "distribuidoras",
+          "petrobras",
+          "preço",
+          "querosene"
+        ],
+        "exclusive_b": [
+          "conclui",
+          "dívida",
+          "extrajudicial",
+          "gpa",
+          "líquida",
+          "recuperação"
+        ]
+      }
+    },
+    {
+      "id": "CASE-003",
+      "topic": "IRÃ · EUA · NOVA",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre Agência Brasil e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 50%.",
+      "left": {
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+        "title": "Nova regra muda destinação da poupança para imóveis",
+        "published": "Sat, 02 Jan 2027 09:15:00 -0300",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -43,38 +174,134 @@
           "negative_hits": []
         }
       },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/retomada-da-guerra-no-ira-reacende-o-risco-de-nova-crise-global-de-energia/",
+        "title": "Retomada da guerra no Irã reacende o risco de nova crise global de energia",
+        "published": "Sat, 02 Jan 2027 13:31:35 +0000",
+        "analysis": {
+          "sentiment": -0.883,
+          "temperature": 67,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.231,
+          "triggers": [
+            {
+              "word": "guerra",
+              "type": "alarme"
+            },
+            {
+              "word": "crise",
+              "type": "negativo"
+            },
+            {
+              "word": "risco",
+              "type": "negativo"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "crise",
+            "risco"
+          ]
+        }
+      },
       "metrics": {
-        "convergence": 24,
-        "divergence": 1,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 3,
+        "convergence": 14,
+        "divergence": 50,
+        "sentiment_delta": 0.883,
+        "temperature_delta": 62,
         "shared_terms": [
-          "mega",
-          "virada"
+          "nova"
         ],
         "exclusive_a": [
-          "apostas",
-          "confira",
-          "ganharam",
-          "números",
-          "sete",
-          "sorteados"
+          "destinação",
+          "imóveis",
+          "muda",
+          "poupança",
+          "regra"
         ],
         "exclusive_b": [
-          "aposta",
-          "desde",
-          "ganhou",
-          "investisse",
-          "quanto",
-          "teria"
+          "crise",
+          "energia",
+          "global",
+          "guerra",
+          "irã",
+          "reacende"
         ]
       }
     },
     {
-      "id": "CASE-002",
-      "topic": "ANO · NOVO · REGRAS",
+      "id": "CASE-004",
+      "topic": "ESTADOS · IPVA · CALENDÁRIO",
       "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e BBC News Brasil. Convergência lexical de 22% com divergência de enquadramento de 1%.",
+      "summary": "Comparativo automático entre G1 Economia e InfoMoney. Convergência lexical de 14% com divergência de enquadramento de 41%.",
+      "left": {
+        "source": "G1 Economia",
+        "url": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+        "title": "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
+        "published": "Fri, 01 Jan 2027 07:00:01 -0000",
+        "analysis": {
+          "sentiment": 0.0,
+          "temperature": 10,
+          "label": "DESCRITIVO / NEUTRO",
+          "intensity_density": 0.0,
+          "triggers": [],
+          "positive_hits": [],
+          "negative_hits": []
+        }
+      },
+      "right": {
+        "source": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/inmet-alerta-para-tempestades-em-ao-menos-24-estados-neste-sabado/",
+        "title": "Inmet alerta para tempestades em ao menos 24 Estados neste sábado",
+        "published": "Sat, 02 Jan 2027 13:54:26 +0000",
+        "analysis": {
+          "sentiment": -0.767,
+          "temperature": 56,
+          "label": "CRÍTICO / ALERTA",
+          "intensity_density": 0.2,
+          "triggers": [
+            {
+              "word": "alerta",
+              "type": "alarme"
+            }
+          ],
+          "positive_hits": [],
+          "negative_hits": [
+            "alerta"
+          ]
+        }
+      },
+      "metrics": {
+        "convergence": 14,
+        "divergence": 41,
+        "sentiment_delta": 0.767,
+        "temperature_delta": 46,
+        "shared_terms": [
+          "estados"
+        ],
+        "exclusive_a": [
+          "calendário",
+          "datas",
+          "desconto",
+          "disponível",
+          "ipva",
+          "quais"
+        ],
+        "exclusive_b": [
+          "alerta",
+          "inmet",
+          "neste",
+          "sábado",
+          "tempestades"
+        ]
+      }
+    },
+    {
+      "id": "CASE-005",
+      "topic": "REGRAS · NOVAS · ANO",
+      "category": "CONVERGÊNCIA DETECTADA",
+      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 22% com divergência de enquadramento de 0%.",
       "left": {
         "source": "G1 Economia",
         "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
@@ -91,13 +318,13 @@
         }
       },
       "right": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
-        "title": "Bebeu na festa de Ano Novo? O que comer para evitar a ressaca",
-        "published": "Thu, 31 Dec 2026 13:29:22 GMT",
+        "source": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+        "title": "Cartões de crédito terão novas regras a partir de janeiro",
+        "published": "Fri, 01 Jan 2027 12:01:00 -0300",
         "analysis": {
           "sentiment": 0.0,
-          "temperature": 8,
+          "temperature": 5,
           "label": "DESCRITIVO / NEUTRO",
           "intensity_density": 0.0,
           "triggers": [],
@@ -107,397 +334,27 @@
       },
       "metrics": {
         "convergence": 22,
-        "divergence": 1,
+        "divergence": 0,
         "sentiment_delta": 0.0,
-        "temperature_delta": 3,
+        "temperature_delta": 0,
         "shared_terms": [
-          "ano",
-          "novo"
+          "novas",
+          "regras"
         ],
         "exclusive_a": [
+          "ano",
           "aposentar",
           "autônomos",
           "empresas",
           "meis",
-          "muda",
-          "novas"
+          "muda"
         ],
         "exclusive_b": [
-          "bebeu",
-          "comer",
-          "evitar",
-          "festa",
-          "ressaca"
-        ]
-      }
-    },
-    {
-      "id": "CASE-003",
-      "topic": "JANEIRO · BOLSA · FAMÍLIA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 0%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
-        "title": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
-        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-        "title": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-        "published": "Thu, 31 Dec 2026 11:52:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 14,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "janeiro"
-        ],
-        "exclusive_a": [
-          "bolsa",
-          "calendário",
-          "completo",
-          "datas",
-          "família",
-          "pagamento"
-        ],
-        "exclusive_b": [
-          "desoneração",
-          "gasolina",
-          "novo",
-          "prorrogada",
-          "valor"
-        ]
-      }
-    },
-    {
-      "id": "CASE-004",
-      "topic": "NOVAS · SIMPLES · NACIONAL",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 14% com divergência de enquadramento de 2%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
-        "title": "Simples Nacional muda em 2027: veja as novas regras para empresas",
-        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
-        "title": "ONS prepara novas medidas para controlar excedente de energia",
-        "published": "Thu, 31 Dec 2026 14:12:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 14,
-        "divergence": 2,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 5,
-        "shared_terms": [
-          "novas"
-        ],
-        "exclusive_a": [
-          "empresas",
-          "muda",
-          "nacional",
-          "regras",
-          "simples",
-          "veja"
-        ],
-        "exclusive_b": [
-          "controlar",
-          "energia",
-          "excedente",
-          "medidas",
-          "ons",
-          "prepara"
-        ]
-      }
-    },
-    {
-      "id": "CASE-005",
-      "topic": "MEI · DÍVIDAS · ENTENDA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 21% com divergência de enquadramento de 0%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
-        "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
-        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-        "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-        "published": "Thu, 31 Dec 2026 14:06:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 21,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "dívidas",
-          "mei"
-        ],
-        "exclusive_a": [
-          "aumento",
-          "concessão",
-          "contribuição",
-          "entenda",
-          "maior",
-          "mil"
-        ],
-        "exclusive_b": [
-          "automaticamente",
-          "desta",
+          "cartões",
+          "crédito",
+          "janeiro",
           "partir",
-          "perdoadas",
-          "serão",
-          "sexta"
-        ]
-      }
-    },
-    {
-      "id": "CASE-006",
-      "topic": "SEXTA · NESTA · FEIRA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre G1 Economia e Agência Brasil. Convergência lexical de 31% com divergência de enquadramento de 1%.",
-      "left": {
-        "source": "G1 Economia",
-        "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-que-horas-sera-o-sorteio-nesta-sexta-feira.ghtml",
-        "title": "Mega da Virada 2026: que horas será o sorteio nesta sexta-feira?",
-        "published": "Fri, 01 Jan 2027 03:00:00 -0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 8,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
-        "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-        "published": "Fri, 01 Jan 2027 11:17:00 -0300",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 31,
-        "divergence": 1,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 3,
-        "shared_terms": [
-          "nesta",
-          "sexta"
-        ],
-        "exclusive_a": [
-          "feira",
-          "horas",
-          "mega",
-          "sorteio",
-          "virada"
-        ],
-        "exclusive_b": [
-          "mínimo",
-          "passa",
-          "salário",
-          "valer"
-        ]
-      }
-    },
-    {
-      "id": "CASE-007",
-      "topic": "EUA · CUBA · AMÉRICA",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 24% com divergência de enquadramento de 38%.",
-      "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo?at_medium=RSS&at_campaign=rss",
-        "title": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba",
-        "published": "Fri, 01 Jan 2027 10:43:43 GMT",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 10,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
-        "title": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições",
-        "published": "Fri, 01 Jan 2027 15:47:00 +0000",
-        "analysis": {
-          "sentiment": -0.767,
-          "temperature": 48,
-          "label": "CRÍTICO / ALERTA",
-          "intensity_density": 0.071,
-          "triggers": [
-            {
-              "word": "ataque",
-              "type": "negativo"
-            }
-          ],
-          "positive_hits": [],
-          "negative_hits": [
-            "ataque"
-          ]
-        }
-      },
-      "metrics": {
-        "convergence": 24,
-        "divergence": 38,
-        "sentiment_delta": 0.767,
-        "temperature_delta": 38,
-        "shared_terms": [
-          "cuba",
-          "eua"
-        ],
-        "exclusive_a": [
-          "américa",
-          "causa",
-          "dividir",
-          "latina",
-          "volta"
-        ],
-        "exclusive_b": [
-          "ataque",
-          "castro",
-          "condições",
-          "diálogo",
-          "quer",
-          "raúl"
-        ]
-      }
-    },
-    {
-      "id": "CASE-008",
-      "topic": "DIÓGENES · SANTOS · FAMILIARES",
-      "category": "CONVERGÊNCIA DETECTADA",
-      "summary": "Comparativo automático entre BBC News Brasil e InfoMoney. Convergência lexical de 40% com divergência de enquadramento de 0%.",
-      "left": {
-        "source": "BBC News Brasil",
-        "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
-        "title": "Diógenes, goleiro do Santos morto em acidente de lancha, é velado por familiares",
-        "published": "Fri, 01 Jan 2027 10:55:31 GMT",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "right": {
-        "source": "InfoMoney",
-        "url": "https://www.infomoney.com.br/brasil/diogenes-e-familiares-sao-velados-em-santos-eterno-menino-da-vila/",
-        "title": "Diógenes e familiares são velados em Santos: ‘Eterno Menino da Vila’",
-        "published": "Fri, 01 Jan 2027 16:01:00 +0000",
-        "analysis": {
-          "sentiment": 0.0,
-          "temperature": 5,
-          "label": "DESCRITIVO / NEUTRO",
-          "intensity_density": 0.0,
-          "triggers": [],
-          "positive_hits": [],
-          "negative_hits": []
-        }
-      },
-      "metrics": {
-        "convergence": 40,
-        "divergence": 0,
-        "sentiment_delta": 0.0,
-        "temperature_delta": 0,
-        "shared_terms": [
-          "diógenes",
-          "familiares",
-          "santos"
-        ],
-        "exclusive_a": [
-          "acidente",
-          "goleiro",
-          "lancha",
-          "morto",
-          "velado"
-        ],
-        "exclusive_b": [
-          "eterno",
-          "menino",
-          "velados",
-          "vila"
+          "terão"
         ]
       }
     }
